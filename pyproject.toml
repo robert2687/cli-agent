@@ -8,7 +8,7 @@
   python = ">=3.9,<3.13"
   beautifulsoup4 = "4.12.3"
   aenum = "3.1.15"
-  certifi = "2023.11.17"
+  certifi = "2024.7.4"
   charset-normalizer = "3.3.2"
   pydantic = "1.10.13"
   pyperclip = ">=1.8.2"
